@@ -1,5 +1,7 @@
 # DarkMesh
 
+> **Status:** Hackathon project — **3rd Annual National Security Hackathon** (Cerebral Valley × Army xTech), Shack15 San Francisco, 2026-05-02/03, Problem Statement 2 (edge deployments). Team Altiair. Reference build; this repo is the demo site, the implementation lives in [digitalnomd/altiair](https://github.com/digitalnomd/altiair).
+
 DarkMesh is Altiair's live demo site for tactical edge mesh coordination in DDIL environments. It shows how Hawkeye-style sensors, Palantir Foundry, CASK-shaped mission data, and decentralized local nodes fit together for resilient human-reviewed cueing.
 
 - Site: [DarkMesh.us](https://darkmesh.us)
@@ -40,3 +42,15 @@ python3 -m http.server 8000
 ```
 
 Auto-deployed via Vercel on push to `main`.
+
+## Stack
+
+Static HTML/CSS/JS site on Vercel. The imported implementation snapshot covers Raspberry Pi 5 and Jetson nodes, a Raft-elected coordinator with a local LLM, gossip world state, a replicated mission ledger, a Rust edge agent, and writeback to Palantir Foundry via OSDK (see [implementation/altiair](implementation/altiair)).
+
+## Related
+
+- [digitalnomd/altiair](https://github.com/digitalnomd/altiair) — implementation repo (upstream of `implementation/altiair`).
+
+## Credits
+
+Team Altiair: Sarah Hatcher, Benjamin Shyong, Rob Grossman, Katherine Lambert.
